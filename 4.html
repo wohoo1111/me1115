@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>熱音社表演紀錄 | 吳英綸</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            
+            background-image: url('image/278f179ace382e6b4df345b467162a1f.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+        }
+        
+        
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.85);
+            z-index: -1;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background: #3498db;
+            color: white;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+        
+        .btn:hover {
+            background: #e74c3c;
+            transform: translateY(-3px);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .youtube-btn {
+            background: #ff0000;
+            margin-left: 0.5rem;
+        }
+        
+        .youtube-btn:hover {
+            background: #cc0000;
+        }
+        
+        h1 {
+            color: #454f80;
+            margin-bottom: 2rem;
+            text-align: center;
+            font-size: 2.5rem;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        
+        .description {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .video-item {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .video-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .video-title {
+            padding: 1rem;
+            font-weight: 600;
+            color: #454f80;
+            text-align: center;
+            background: white;
+            margin: 0;
+            font-size: 1.3rem;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .image-wrapper {
+            position: relative;
+            width: 100%;
+            height: 0;
+            padding-bottom: 56.25%;
+            overflow: hidden;
+        }
+        
+        .image-wrapper img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .video-item:hover .image-wrapper img {
+            transform: scale(1.05);
+        }
+        
+        .performance-description {
+            padding: 1.5rem;
+            background: #f8f9fa;
+            border-top: 1px solid #eee;
+        }
+        
+        .performance-description h3 {
+            color: #e74c3c;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+        
+        .performance-description p {
+            margin-bottom: 0.8rem;
+            color: #555;
+            line-height: 1.5;
+        }
+        
+        .performance-details {
+            background: #e8f4fc;
+            padding: 0.8rem;
+            border-radius: 4px;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+        }
+        
+        .video-actions {
+            padding: 1rem;
+            text-align: center;
+            background: white;
+            border-top: 1px solid #eee;
+        }
+        
+        .header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .header {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+            
+            .video-actions {
+                display: flex;
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+            
+            .youtube-btn {
+                margin-left: 0;
+                margin-top: 0.5rem;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>資管X化工X土木X心理 宿營紀錄</h1>
+        </div>
+        
+        <div class="description">
+            <p>為期兩個多月練習期間的各種照片。</p>
+        </div>
+        
+        <div class="video-grid">
+           
+            <div class="video-item">
+                <div class="video-title">第一次驗收</div>
+                <div class="image-wrapper">
+                    <img src="image/54706206749_3d1f84afca_h.jpg" alt="新手PK賽表演現場">
+                </div>
+                <div class="performance-description">
+                    <h3>第一次當活動長級的驗收</h3>
+                    <p>第一次驗收時，意識到自己已經不是要下去跳舞的對象，突然發現這似乎也是成長的一部分。</p>
+                    <p>當長級也可以快快樂樂的。</p>
+                    
+                </div>
+                
+            </div>
+            
+            
+            <div class="video-item">
+                <div class="video-title">第二次驗收</div>
+                <div class="image-wrapper">
+                    <img src="image/54706176893_2badbeb36d_h.jpg" alt="期末成發現場">
+                </div>
+                <div class="performance-description">
+                    <h3>疲憊的我們</h3>
+                    <p>那一天工人在驗收交際舞時多少都有出一些問題。</p>
+                    <p>當看到攝影站在我們面前拍我們時原本緊繃的心情放鬆許多。</p>
+                    
+                </div>
+               
+            </div>
+            
+            
+            <div class="video-item">
+                <div class="video-title">總驗</div>
+                <div class="image-wrapper">
+                    <img src="image/54706216514_fa753e3ad7_h.jpg" alt="社團博覽會表演">
+                </div>
+                <div class="performance-description">
+                    <h3>壓力山大的工人們</h3>
+                    <p>那一天活動組的工人驗收的狀況都還不錯，但是卡在火舞跟水舞，兩大最累的舞。</p>
+                    <p>看到後面工人的表情可知道工人們的壓力都很大。</p>
+                    
+                </div>
+                
+            </div>
+
+            <div class="video-item">
+                <div class="video-title">練習照片</div>
+                <div class="image-wrapper">
+                    <img src="image/54706309455_7fb0d1f80a_h.jpg" alt="社團博覽會表演">
+                </div>
+                <div class="performance-description">
+                    <h3>家長回歸</h3>
+                    <p>驗收的時候身為資管大家長-鍾昌宇有帶著飲料回來探望資管系的我們。</p>
+                    <p>很開心，也有一種自己從工人變為長級的成長感。</p>
+                    <p>但也有點惆悵，因為和去年的夥伴都不一樣了。</p>
+                    
+                </div>
+                
+            </div>
+
+            <div class="video-item">
+                <div class="video-title">練習照片</div>
+                <div class="image-wrapper">
+                    <img src="image/54704077191_bea61d6a41_h.jpg" alt="社團博覽會表演">
+                </div>
+                <div class="performance-description">
+                    <h3>活動長級們</h3>
+                    <p>晚上練習陪伴的活動長級們。在夏天的夜晚，教室外聚集著各個練習特技光球、光棍、旗舞的學弟妹。</p>
+                    
+                    
+                </div>
+                
+            </div>
+
+            <div class="video-item">
+                <div class="video-title">練習照片</div>
+                <div class="image-wrapper">
+                    <img src="image/54705985046_a2278f74ec_h.jpg" alt="社團博覽會表演">
+                </div>
+                <div class="performance-description">
+                    <h3>交際舞動作教學</h3>
+                    <p>當下工人反映活動組和隊輔組的動作不一樣，我和另外兩位長級在處裡這個狀況。</p>
+                   
+                </div>
+                
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="index.html" class="btn">返回主頁</a>
+        </div>
+    </div>
+</body>
+</html>
